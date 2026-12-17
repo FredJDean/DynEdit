@@ -1,6 +1,8 @@
 # DynEdit
 
-**DynEdit: Dynamic Entropy-Guided Sequential Editing for Large Language Models**
+## DynEdit: Dynamic Entropy-Guided Sequential Editing for Large Language Models 
+
+### Accepted by NeurIPS 2026
 
 DynEdit is a long-form knowledge editing framework built on the AnyEdit codebase. It adapts the editing schedule and optimization strength to the uncertainty of each target token, helping an editor preserve important facts across extended answers.
 
