@@ -1,0 +1,3 @@
+# python3 -m experiments.evaluate_uns     --alg_name=unke_ARE    --model_name=/mnt/workspace/fujinhu/models/Qwen2.5-7B-Instruct    --hparams_fname=Qwen2.5-7B-Instruct.json  --ds_name=unke     --dataset_size_limit=1000     --num_edits=1
+
+python3 -m experiments.evaluate_uns  --alg_name=unke_ARE  --model_name=/mnt/workspace/fujinhu/models/Meta-Llama-3-8B-Instruct --hparams_fname=Llama3-8B-Instruct.json  --ds_name=unke 
